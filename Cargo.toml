@@ -1,0 +1,18 @@
+[package]
+name = "rattle-anything"
+version = "0.2.1"
+edition = "2024"
+description = "Check a Rattle port against the program it replaces: replay recorded cases through a standalone Rattle executable, then gate on the proofs."
+license = "MIT"
+publish = false
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+# float_roundtrip: recorded floats must survive parsing bit for bit.
+serde_json = { version = "1", features = ["float_roundtrip", "preserve_order"] }
+sha2 = "0.10"
+
+[lints.rust]
+unsafe_code = "forbid"

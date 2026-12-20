@@ -1,0 +1,8 @@
+# A whole program ported to Rattle: one binary, with a `.rs` root, which may print.
+
+load("@rattle//bazel:rules.bzl", "rattle_binary")
+
+rattle_binary(
+    name = "checksum",
+    deps = ["@rattle//library/std"],
+)

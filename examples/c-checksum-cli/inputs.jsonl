@@ -1,0 +1,5 @@
+{"name": "one", "args": ["hello"]}
+{"name": "spaces", "args": ["two words", "  padded   out  "]}
+{"name": "empty", "args": [""]}
+{"name": "none", "args": []}
+{"name": "unicode", "args": ["ünïcödé 😀", "日本語 テキスト"]}

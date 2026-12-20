@@ -1,0 +1,7 @@
+"""A whole program ported to Rattle: Rust Anything replays it from the outside."""
+
+bazel_dep(name = "rattle")
+local_path_override(
+    module_name = "rattle",
+    path = "/path/to/rattle/rattle",  # the `rattle/` folder of a checkout of github.com/anthropics/rattle
+)

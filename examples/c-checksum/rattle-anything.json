@@ -1,0 +1,101 @@
+{
+  "schema": "rattle-anything/unit@1",
+  "name": "checksum",
+  "language": "c",
+  "original": "src/checksum.c",
+  "port_crate": "checksum_port",
+  "replay_crate": "checksum_replay",
+  "recording": {
+    "cases": "recording/cases.jsonl",
+    "lines": 1026,
+    "sha256": "f5e47993374810c104ed0f16d4bbf8c7d5669943f64c77510fbc0ed0e2902b16"
+  },
+  "exports": [
+    {
+      "name": "adler32",
+      "params": [
+        {
+          "name": "data",
+          "type": "opt<bytes>"
+        }
+      ],
+      "returns": "u32",
+      "fallible": false,
+      "prototype": "uint32_t adler32(const char *data)",
+      "origin": "src/checksum.c:5"
+    },
+    {
+      "name": "fnv1a",
+      "params": [
+        {
+          "name": "data",
+          "type": "opt<bytes>"
+        }
+      ],
+      "returns": "u32",
+      "fallible": false,
+      "prototype": "uint32_t fnv1a(const char *data)",
+      "origin": "src/checksum.c:15"
+    },
+    {
+      "name": "clamp",
+      "params": [
+        {
+          "name": "value",
+          "type": "i32"
+        },
+        {
+          "name": "low",
+          "type": "i32"
+        },
+        {
+          "name": "high",
+          "type": "i32"
+        }
+      ],
+      "returns": "i32",
+      "fallible": false,
+      "prototype": "int clamp(int value, int low, int high)",
+      "origin": "src/checksum.c:25"
+    },
+    {
+      "name": "gcd",
+      "params": [
+        {
+          "name": "a",
+          "type": "i64"
+        },
+        {
+          "name": "b",
+          "type": "i64"
+        }
+      ],
+      "returns": "i64",
+      "fallible": false,
+      "prototype": "long gcd(long a, long b)",
+      "origin": "src/checksum.c:31"
+    },
+    {
+      "name": "mean3",
+      "params": [
+        {
+          "name": "a",
+          "type": "f64"
+        },
+        {
+          "name": "b",
+          "type": "f64"
+        },
+        {
+          "name": "c",
+          "type": "f64"
+        }
+      ],
+      "returns": "f64",
+      "fallible": false,
+      "prototype": "double mean3(double a, double b, double c)",
+      "origin": "src/checksum.c:42"
+    }
+  ],
+  "skipped": []
+}

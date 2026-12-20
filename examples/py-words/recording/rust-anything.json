@@ -1,0 +1,186 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/textkit/words.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "words-rs",
+  "exports": [
+    {
+      "name": "slugify",
+      "file": "src/textkit/words.py",
+      "line": 10,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "sep",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false,
+          "default": "\"-\""
+        },
+        {
+          "name": "max_length",
+          "ts_type": "int | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None",
+          "keyword_only": true
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "word_counts",
+      "file": "src/textkit/words.py",
+      "line": 21,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "min_length",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "1"
+        }
+      ],
+      "returns": "Record<string, int>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "chunk",
+      "file": "src/textkit/words.py",
+      "line": 31,
+      "params": [
+        {
+          "name": "items",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "size",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "int[][]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "page_count",
+      "file": "src/textkit/words.py",
+      "line": 38,
+      "params": [
+        {
+          "name": "total",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "per_page",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "mean",
+      "file": "src/textkit/words.py",
+      "line": 43,
+      "params": [
+        {
+          "name": "values",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "clipped",
+      "file": "src/textkit/words.py",
+      "line": 55,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "limits",
+          "ts_type": "Limits | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "Limits",
+      "file": "src/textkit/words.py",
+      "line": 48,
+      "reason": "class: decorated with `@dataclasses.dataclass`, public class attribute `max_length`, public class attribute `sep`"
+    },
+    {
+      "name": "walk",
+      "file": "src/textkit/words.py",
+      "line": 68,
+      "reason": "generator: returns a lazy iterator"
+    },
+    {
+      "name": "apply",
+      "file": "src/textkit/words.py",
+      "line": 73,
+      "reason": "calls its parameter `fn`: a callable"
+    },
+    {
+      "name": "configure",
+      "file": "src/textkit/words.py",
+      "line": 77,
+      "reason": "takes `**kwargs`"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schema": "rattle-anything/unit@1",
+  "name": "words",
+  "language": "python",
+  "original": "src/textkit/words.py",
+  "port_crate": "words_port",
+  "replay_crate": "words_replay",
+  "recording": {
+    "cases": "recording/cases.jsonl",
+    "lines": 1257,
+    "sha256": "79932e408a5aa98f577c8d92b1ee6400aca68c0cf697168c691f61c9aeb62e4a"
+  },
+  "exports": [
+    {
+      "name": "chunk",
+      "params": [
+        {
+          "name": "items",
+          "type": "list<i64>"
+        },
+        {
+          "name": "size",
+          "type": "i64"
+        }
+      ],
+      "returns": "list<list<i64>>",
+      "fallible": true,
+      "origin": "src/textkit/words.py:31"
+    },
+    {
+      "name": "page_count",
+      "params": [
+        {
+          "name": "total",
+          "type": "i64"
+        },
+        {
+          "name": "per_page",
+          "type": "i64"
+        }
+      ],
+      "returns": "i64",
+      "fallible": true,
+      "origin": "src/textkit/words.py:38"
+    },
+    {
+      "name": "mean",
+      "params": [
+        {
+          "name": "values",
+          "type": "list<f64>"
+        }
+      ],
+      "returns": "f64",
+      "fallible": true,
+      "origin": "src/textkit/words.py:43"
+    }
+  ],
+  "skipped": [
+    {
+      "name": "slugify",
+      "reason": "kept in the original: needs Unicode normalization tables, which the standard library lacks"
+    },
+    {
+      "name": "word_counts",
+      "reason": "its result: the type `Record<string, int>` can't cross the replay wire yet"
+    },
+    {
+      "name": "clipped",
+      "reason": "parameter `limits`: the type `Limits` can't cross the replay wire yet"
+    }
+  ]
+}

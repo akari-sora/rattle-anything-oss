@@ -1,0 +1,40 @@
+{
+  "schema": "rattle-anything/unit@1",
+  "name": "text",
+  "language": "ts",
+  "original": "src/text.ts",
+  "port_crate": "text_port",
+  "replay_crate": "text_replay",
+  "recording": {
+    "cases": "recording/cases.jsonl",
+    "lines": 446,
+    "sha256": "557a522ce96d7177a7d991c3851da2f3a15dc897db66dcd98e72da5d7422685e"
+  },
+  "exports": [
+    {
+      "name": "shout",
+      "params": [
+        {
+          "name": "text",
+          "type": "str"
+        }
+      ],
+      "returns": "str",
+      "fallible": true,
+      "origin": "src/text.ts:1"
+    },
+    {
+      "name": "initials",
+      "params": [
+        {
+          "name": "name",
+          "type": "utf16"
+        }
+      ],
+      "returns": "utf16",
+      "fallible": true,
+      "origin": "src/text.ts:5"
+    }
+  ],
+  "skipped": []
+}

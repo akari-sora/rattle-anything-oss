@@ -1,0 +1,12 @@
+# Written by rattle-anything. `rattle-anything check` refuses `proved = False`, `unproved`,
+# `unproved_tests`, `axioms` and foreign code (`cc_deps`, `rust_deps`) in this file.
+
+load("@rattle//bazel:rules.bzl", "rattle_binary")
+
+rattle_binary(
+    name = "text_replay",
+    deps = [
+        "//port:text_port",
+        "@rattle//library/std",
+    ],
+)

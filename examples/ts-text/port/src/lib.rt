@@ -1,0 +1,8 @@
+//! The crate of the port of `src/text.ts`.
+//!
+//! This root is plain Rattle and says nothing of IO, so the dialect file below it can't print,
+//! read a file or reach the recording. Contracts go in `.rt` files beside `port.rs`.
+
+#![targets("x86_64-linux")]
+
+pub mod port;
